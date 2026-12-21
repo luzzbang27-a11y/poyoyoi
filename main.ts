@@ -1,0 +1,1 @@
+controller.moveSprite(null)
